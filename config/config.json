@@ -1,0 +1,16 @@
+{
+  "build": "vgb7-1fb70b",
+  "stack": [
+    "lua",
+    "typescript",
+    "csharp",
+    "java"
+  ],
+  "flags": {
+    "core": false,
+    "utils": false,
+    "misc": false
+  },
+  "revision": 682,
+  "rev": "qn6e-2260"
+}
