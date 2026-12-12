@@ -1,0 +1,7 @@
+# vgb7-1fb70b
+dist/
+node_modules/
+*.user
+*.luac
+*.tsbuildinfo
+# v4uz-fdbe
