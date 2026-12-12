@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <AssemblyName>call-of-duty-warzone-loader</AssemblyName>
+  </PropertyGroup>
+</Project>
+# 9b8h-443d
